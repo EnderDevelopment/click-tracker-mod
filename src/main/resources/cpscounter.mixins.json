@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.example.cpscounter.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MouseHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

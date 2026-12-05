@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "cpscounter",
+  "version": "1.0.0",
+  "name": "CPS Counter",
+  "description": "Shows clicks per second for left and right click with a fully customizable HUD.",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.example.cpscounter.CpsMod"
+    ],
+    "client": [
+      "com.example.cpscounter.CpsClient"
+    ]
+  },
+  "mixins": [
+    "cpscounter.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
